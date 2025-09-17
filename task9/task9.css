@@ -1,0 +1,18 @@
+.a1{
+    border: 2px red solid;
+    display: flex;
+    flex-wrap: wrap;
+    width: 300px;
+    padding: 3px;
+    flex-direction: row;
+    align-content: flex-start;
+}
+.a1 div{
+    color: white;
+    width: calc(97% / 3);
+    height: 40px;
+    text-align: center;
+    box-sizing: border-box;
+    padding: 10px;
+    margin: 0px 0px 3px 3px;
+}

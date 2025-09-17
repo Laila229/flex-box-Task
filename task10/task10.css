@@ -1,0 +1,35 @@
+.a1{
+    display: flex;
+    justify-content: flex-start;
+}
+.a1 .aa,
+.a3 .aa{
+    align-self: flex-end;
+}
+.a1 span,
+.a3 span{
+    margin: 5px;
+}
+.a2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+input{
+    border-radius: 30px;
+}
+button{
+    background-color: rgb(172, 168, 168);
+    border-radius: 30px;
+}
+.a3{
+    background-color: rgb(172, 168, 168);
+    display: flex;
+    justify-content: flex-start;
+}
+img {
+    width: 300px;
+}
+.a2 div{
+    width: 100%;
+}

@@ -1,0 +1,16 @@
+.a1{
+    border: 1px solid #00008d;
+    padding: 20px;
+    width: 300px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+.a1 div{
+    background-color: #434371;
+    color: white;
+    width: 100px;
+    padding: 5px;
+}

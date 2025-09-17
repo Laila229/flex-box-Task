@@ -1,0 +1,16 @@
+.a1{
+    margin: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    width: 346px;
+    flex-direction: row;
+    background-color: #eee;
+    justify-content: space-around;
+}
+.a1 div{
+    background-color: darkblue;
+    color: white;
+    margin: 5px;
+    padding: 10px;
+    border-radius: 10px;
+}

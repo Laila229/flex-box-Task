@@ -1,0 +1,13 @@
+.a1{
+    background-color: darkgoldenrod;
+    padding: 5px 5px 0px 0px;
+    display: flex;
+    flex-direction: column;
+}
+.a1 div{
+    color: white;
+    text-align: center;
+    height: 40px;
+    box-sizing: border-box;
+    padding-top: 10px
+}

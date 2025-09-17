@@ -1,0 +1,12 @@
+.a1{
+    display: flex;
+    flex: 1 1 25%;
+}
+.a1 div{
+    color: white;
+    text-align: center;
+}
+img{
+    width: 20px;
+    height: 20px;
+}

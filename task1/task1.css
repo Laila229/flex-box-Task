@@ -1,0 +1,15 @@
+.a1{
+    background-color: rgb(0, 0, 61);
+    width: 1000px;
+    height: 300px;
+    padding-top: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+}
+.a1 div{
+    background-color: white;
+    height: 200px;
+    width: 200px;
+    margin-left: 20px;
+}
